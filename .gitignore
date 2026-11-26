@@ -8,3 +8,5 @@ cache_youtube.json.tmp
 machine-learning-Bot-telegram/
 
 .claude/
+
+.vscode/

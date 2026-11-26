@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+cache_youtube.json
+cache_youtube.json.tmp
+
+machine-learning-Bot-telegram/
+
+.claude/
